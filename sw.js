@@ -1,5 +1,5 @@
 // Estante de Leituras: guarda o app no aparelho para abrir também sem internet.
-const VERSION = "estante-v3";
+const VERSION = "estante-v4";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", e => {
